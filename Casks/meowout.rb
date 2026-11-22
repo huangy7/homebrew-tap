@@ -1,11 +1,11 @@
 cask "meowout" do
-  version "1.9.3"
+  version "1.10.0"
   
   if Hardware::CPU.intel?
-    sha256 "a0adacb38f707d8c98bcf4550310d62621773aee226f1fcece5b6d03c0bcdf1f"
+    sha256 "62f2ed53437da4191fc3784cb64f06cb32fa8efb1fb468321b8ff32cf05b7b7d"
     url "https://github.com/huangy7/MeowOut/releases/download/v#{version}/MeowOut-x86_64.dmg"
   else
-    sha256 "fa1381dcba03a9bfdbed4277068d919815d07a097c2983d1c1a9dfbfbbb9b3f8"
+    sha256 "7903c6236a96d271a8bce920c9108fe5bcc49a04a3ed1d15a805a9c933595241"
     url "https://github.com/huangy7/MeowOut/releases/download/v#{version}/MeowOut-arm64.dmg"
   end
 
