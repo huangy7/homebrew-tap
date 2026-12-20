@@ -1,11 +1,11 @@
 cask "lokii" do
-  version "0.2.4"
+  version "0.2.5"
 
   if Hardware::CPU.intel?
-    sha256 "59d424a2be7e8ec3d2046fdba5f3b907d2f700d122e54c39be0397808e88b3c7"
+    sha256 "4ccc7c8d228395b5ba02ca901b72ed78396c10ce849ad4e795c141ac61713941"
     url "https://github.com/huangy7/lokii/releases/download/v#{version}/Lokii-x86_64.dmg"
   else
-    sha256 "50f8f67cad97ea0da3783378a35298fff25744e130e2a914e8c648787e7d7804"
+    sha256 "1921a82880cfd4332d19683b3fcc5e1960e7b84b51892771634620be58146a5d"
     url "https://github.com/huangy7/lokii/releases/download/v#{version}/Lokii-arm64.dmg"
   end
 
